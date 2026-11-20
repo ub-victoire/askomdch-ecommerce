@@ -2,8 +2,6 @@
 source-exports/
 
 # Credentials and environment variables
-.env
-.env.*
 !.env.example
 
 # Temporary files
@@ -14,3 +12,5 @@ __pycache__/
 
 # Maven build output
 automation/target/
+config.bat
+node_modules
